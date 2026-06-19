@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.env
+.keys/
+examples/.keys/
+examples/node_modules/
